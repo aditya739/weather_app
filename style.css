@@ -1,0 +1,139 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0d324d, #7fcd91); /* blue-green gradient */
+  color: #fff;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+
+.left-panel {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(13, 50, 77, 0.6); 
+  backdrop-filter: blur(10px);
+}
+
+.weather-overlay {
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(0, 128, 128, 0.3); 
+  backdrop-filter: blur(18px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  width: 70%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.weather-overlay h2 {
+  margin-bottom: 8px;
+  font-size: 1.8rem;
+  color: #c8f7c5; 
+}
+
+.weather-overlay p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #dff6ff; 
+}
+
+.weather-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.weather-details img {
+  width: 60px;
+  height: 60px;
+}
+
+.extra-info {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: #b9e6ff;
+}
+
+
+.right-panel {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 150, 136, 0.25); 
+  backdrop-filter: blur(10px);
+}
+
+.search-box {
+  text-align: center;
+  width: 70%;
+  background: rgba(13, 50, 77, 0.4); 
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.search-box h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #9fffe0; 
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.search-box input::placeholder {
+  color: #b2ebf2; 
+}
+
+.search-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: linear-gradient(135deg, #38ef7d, #11998e);
+  transform: scale(1.05);
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

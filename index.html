@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+  
+    <div class="left-panel">
+      <div id="weatherOverlay" class="weather-overlay">
+        <h2 id="cityName">Your City</h2>
+        <p id="date"></p>
+        <div class="weather-details">
+          <img id="icon" alt="Weather Icon">
+          <div>
+            <p id="temp">--°C</p>
+            <p id="condition">Condition</p>
+          </div>
+        </div>
+        <div class="extra-info">
+          <p id="humidity">Humidity: --%</p>
+          <p id="wind">Wind: -- m/s</p>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="right-panel">
+      <div class="search-box">
+        <h1>Weather Search</h1>
+        <input type="text" id="cityInput" placeholder="Enter city...">
+        <button onclick="getWeather()">Search</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
