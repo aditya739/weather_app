@@ -1,0 +1,3 @@
+<p>
+  Welcome to <strong>Weather54</strong> — your reliable web application built with clean <code>HTML</code>, <code>CSS</code>, and <code>JavaScript</code> to provide up-to-date weather forecasts. By entering your city or ZIP/postal code, the app fetches real-time data from a weather API and displays information such as temperature, humidity, wind speed, and forecast for the coming days. The interface is user-friendly, responsive across devices, and features intuitive visuals like icons for sunny, rainy, or cloudy conditions. Whether you're planning your day or week ahead, Weather54 makes tracking the weather simple, informative, and visually engaging.
+</p>
